@@ -27,18 +27,18 @@ const categories = [
         price: '৳3,999',
         popular: false,
         features: ['5 Pages', 'Mobile Responsive', 'Menu Section', 'WhatsApp Button', '7-Day Delivery'],
-        demoLink: '' // ← এখানে link add করো
+        demoLink: '' 
       },
       {
         name: 'Standard',
-        price: '৳6,999',
+        price: '৳5,999',
         popular: true,
         features: ['10 Pages', 'Premium Animations', 'Online Reservation', 'Gallery Section', '5-Day Delivery'],
-        demoLink: '' // ← এখানে link add করো
+        demoLink: ''
       },
       {
         name: 'Premium',
-        price: '৳9,999',
+        price: '৳7,999',
         popular: false,
         features: ['Unlimited Pages', 'WhatsApp Ordering', '1 Month Support', '1-Day Delivery'],
         demoLink: 'https://respre.netlify.app/'
@@ -53,24 +53,24 @@ const categories = [
     plans: [
       {
         name: 'Simple',
-        price: '৳4,999',
+        price: '৳2999',
         popular: false,
         features: ['5 Pages', 'Mobile Responsive', 'Menu Categories', 'WhatsApp Button', '7-Day Delivery'],
-        demoLink: 'https://fcbasic.netlify.app/' // ← এখানে link add করো
+        demoLink: 'https://fcbasic.netlify.app/'
       },
       {
         name: 'Standard',
-        price: '৳5,999',
+        price: '৳4999',
         popular: true,
         features: ['10 Pages', 'Cart System', 'Premium Animations', 'Gallery Section', '5-Day Delivery'],
-        demoLink: 'https://fcstand.netlify.app/' // ← এখানে link add করো
+        demoLink: 'https://fcstand.netlify.app/'
       },
       {
         name: 'Premium',
-        price: '৳7,999',
+        price: '৳5999',
         popular: false,
         features: ['Unlimited Pages', 'Full Cart & Ordering', 'Admin Panel', '1 Month Support', '3-Day Delivery'],
-        demoLink: 'https://foodcpre.netlify.app/' // ← এখানে link add করো
+        demoLink: 'https://foodcpre.netlify.app/' 
       }
     ]
   },
