@@ -34,7 +34,7 @@ const categories = [
         price: '৳5,999',
         popular: true,
         features: ['10 Pages', 'Premium Animations', 'Online Reservation', 'Gallery Section', '5-Day Delivery'],
-        demoLink: ''
+        demoLink: 'https://resstand.netlify.app/'
       },
       {
         name: 'Premium',
